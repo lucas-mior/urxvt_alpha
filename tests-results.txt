@@ -1,25 +1,2 @@
 
 build.sh [01;38;2;255;000;000mtest[0m
-+ + + + + tcc -I/home/lucas/.local/src/000mine/urxvt_alpha/cbase -std=c11 -Wfatal-errors -DTESTING=1 -DTESTING_assertions=0 -c cbase/assertions.c -otcc bin/obj/test-cbase/tcc/assertions.otcc
- -I/home/lucas/.local/src/000mine/urxvt_alpha/cbase -I/home/lucas/.local/src/000mine/urxvt_alpha/cbase -std=c11tcc -std=c11tcc -I/home/lucas/.local/src/000mine/urxvt_alpha/cbase -Wfatal-errors -std=c11 -Wfatal-errors -I/home/lucas/.local/src/000mine/urxvt_alpha/cbase -DTESTING=1 -Wfatal-errors -DTESTING_utf8=0 -DTESTING=1 -std=c11 -DTESTING_ascii_normalization=0 -Wfatal-errors -c -DTESTING=1 cbase/ascii_normalization.c -DTESTING=1 -o -c -DTESTING_array=0 bin/obj/test-cbase/tcc/ascii_normalization.o cbase/utf8.c -DTESTING_generic=0 -c -o
- -c bin/obj/test-cbase/tcc/utf8.o cbase/array.c
- cbase/generic.c -o -o bin/obj/test-cbase/tcc/array.o
- bin/obj/test-cbase/tcc/generic.o
-+ tcc -I/home/lucas/.local/src/000mine/urxvt_alpha/cbase -std=c11 -Wfatal-errors -DTESTING=1 -DTESTING_string=0 -c cbase/string.c -o bin/obj/test-cbase/tcc/string.o
-+ tcc -I/home/lucas/.local/src/000mine/urxvt_alpha/cbase -std=c11 -Wfatal-errors -DTESTING=1 -DTESTING_ryu=0 -c cbase/ryu.c -o bin/obj/test-cbase/tcc/ryu.o
-+ + + tcctcc -I/home/lucas/.local/src/000mine/urxvt_alpha/cbase -std=c11tcc -Wfatal-errors -I/home/lucas/.local/src/000mine/urxvt_alpha/cbase -DTESTING=1 -I/home/lucas/.local/src/000mine/urxvt_alpha/cbase -std=c11 -DTESTING_strtonum=0 -std=c11 -Wfatal-errors -c -Wfatal-errors -DTESTING=1 cbase/strtonum.c -DTESTING=1 -DTESTING_util=0 -o -DTESTING_numtostr=0 -c bin/obj/test-cbase/tcc/strtonum.o -c cbase/util.c
- cbase/numtostr.c -o -o bin/obj/test-cbase/tcc/util.o bin/obj/test-cbase/tcc/numtostr.o
-
-+ tcc -I/home/lucas/.local/src/000mine/urxvt_alpha/cbase -std=c11 -Wfatal-errors -DTESTING=1 -DTESTING_arena=0 -c cbase/arena.c -o bin/obj/test-cbase/tcc/arena.o
-+ tcc -I/home/lucas/.local/src/000mine/urxvt_alpha/cbase -std=c11 -Wfatal-errors -DTESTING=1 -DTESTING_windows=0 -c cbase/windows.c -o bin/obj/test-cbase/tcc/windows.o
-+ tcc -I/home/lucas/.local/src/000mine/urxvt_alpha/cbase -std=c11 -Wfatal-errors -DTESTING=1 -DTESTING_allocator=0 -c cbase/allocator.c -o bin/obj/test-cbase/tcc/allocator.o
-+ + tcc -I/home/lucas/.local/src/000mine/urxvt_alpha/cbase -std=c11 -Wfatal-errors -DTESTING=1 -DTESTING_time=0 -c cbase/time.c -o bin/obj/test-cbase/tcc/time.o
-tcc -I/home/lucas/.local/src/000mine/urxvt_alpha/cbase -std=c11 -Wfatal-errors -DTESTING=1 -DTESTING_memory=0 -c cbase/memory.c -o bin/obj/test-cbase/tcc/memory.o
-+ tcc -I/home/lucas/.local/src/000mine/urxvt_alpha/cbase -std=c11 -Wfatal-errors -DTESTING=1 -DTESTING_rapidhash=0 -c cbase/rapidhash.c -o bin/obj/test-cbase/tcc/rapidhash.o
-+ tcc -I/home/lucas/.local/src/000mine/urxvt_alpha/cbase -std=c11 -Wfatal-errors -DTESTING=1 -DTESTING_directory=0 -c cbase/directory.c -o bin/obj/test-cbase/tcc/directory.o
-+ tcc -I/home/lucas/.local/src/000mine/urxvt_alpha/cbase -std=c11 -Wfatal-errors -DTESTING=1 -DTESTING_fs=0 -c cbase/fs.c -o bin/obj/test-cbase/tcc/fs.o
-+ tcc -I/home/lucas/.local/src/000mine/urxvt_alpha/cbase -std=c11 -Wfatal-errors -DTESTING=1 -DTESTING_some_math=0 -c cbase/some_math.c -o bin/obj/test-cbase/tcc/some_math.o
-+ tcc -I/home/lucas/.local/src/000mine/urxvt_alpha/cbase -std=c11 -Wfatal-errors -DTESTING=1 -DTESTING_threads=0 -c cbase/threads.c -o bin/obj/test-cbase/tcc/threads.o
-+ tcc -I/home/lucas/.local/src/000mine/urxvt_alpha/cbase -std=c11 -Wfatal-errors -DTESTING=1 -DTESTING_fmt=0 -c cbase/fmt.c -o bin/obj/test-cbase/tcc/fmt.o
-+ tcc -I/home/lucas/.local/src/000mine/urxvt_alpha/cbase -std=c11 -Wfatal-errors -DTESTING=1 -DTESTING_command=0 -c cbase/command.c -o bin/obj/test-cbase/tcc/command.o
-+ ar rcs bin/obj/test-cbase/tcc/libcbase.a bin/obj/test-cbase/tcc/arena.o bin/obj/test-cbase/tcc/allocator.o bin/obj/test-cbase/tcc/memory.o bin/obj/test-cbase/tcc/rapidhash.o bin/obj/test-cbase/tcc/generic.o bin/obj/test-cbase/tcc/assertions.o bin/obj/test-cbase/tcc/array.o bin/obj/test-cbase/tcc/utf8.o bin/obj/test-cbase/tcc/ascii_normalization.o bin/obj/test-cbase/tcc/util.o bin/obj/test-cbase/tcc/strtonum.o bin/obj/test-cbase/tcc/numtostr.o bin/obj/test-cbase/tcc/string.o bin/obj/test-cbase/tcc/time.o bin/obj/test-cbase/tcc/fs.o bin/obj/test-cbase/tcc/ryu.o bin/obj/test-cbase/tcc/windows.o bin/obj/test-cbase/tcc/directory.o bin/obj/test-cbase/tcc/threads.o bin/obj/test-cbase/tcc/some_math.o bin/obj/test-cbase/tcc/fmt.o bin/obj/test-cbase/tcc/command.o
